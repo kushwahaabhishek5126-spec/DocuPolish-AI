@@ -1,0 +1,5 @@
+{
+  "name": "DocuPolish AI",
+  "description": "An intelligent document enhancement assistant that cleans, straightens, and formats scanned documents while preserving original signatures and stamps.",
+  "requestFramePermissions": []
+}
